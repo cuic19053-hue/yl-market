@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:17](https://raw.githubusercontent.com/cuic19053-hue/yl-market/main/media/demo.mp4)**　海报写了20斤，门店能兑现吗？
+
+[![点击观看 05 时令选品与品牌创作 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-market/main/media/demo.mp4)
+
+00:00 分配到货　·　00:22 保留门店承诺　·　00:41 扣除损耗
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-market/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **05 · 损耗后还能兑现多少斤**　打开项目后按 Alt + T。把损耗率从 10% 调到 8%，再增加一斤门店承诺。
 
 合成样例核对　可承诺量从 41 到 42 斤。合计 42 斤时刚好够，再多 1 斤就有缺口。试算可导出并在本机复算，不改写业务单据。
